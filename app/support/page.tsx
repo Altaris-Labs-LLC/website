@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 export const metadata = {
   title: "Support — Altaris Labs",
   description:
-    "Get help with Ascent Games apps, or contact Altaris Labs about custom software development.",
+    "Get help with Universal Academy Algebra 1, Ascent Games apps, or contact Altaris Labs about custom software development.",
 };
 
 /**
@@ -24,12 +24,28 @@ export default function Page() {
         <p className="eyebrow">Altaris Labs</p>
         <h2>How can we help?</h2>
         <p className="large-copy">
-          Altaris Labs builds custom software and publishes Ascent Games.
-          Choose the path that matches what you need — product support for
-          our apps, or project support if you are building with us.
+          Altaris Labs builds custom software and publishes Universal Academy
+          and Ascent Games. Choose the path that matches what you need —
+          product support for our apps, or project support if you are
+          building with us.
         </p>
 
         <div className="support-path-grid">
+          <article className="support-path-card">
+            <p className="eyebrow">Universal Academy</p>
+            <h3>Algebra 1 support</h3>
+            <p>
+              Help with Universal Academy Algebra 1: lessons, practice,
+              worked solutions, and saved progress.
+            </p>
+            <Link
+              className="button primary"
+              href="/universal-academy/algebra-1/support"
+            >
+              Open Algebra 1 help
+            </Link>
+          </article>
+
           <article className="support-path-card">
             <p className="eyebrow">Ascent Games</p>
             <h3>App support</h3>

@@ -40,6 +40,13 @@ export default function Page() {
             questions: {site.email}.
           </p>
           <p className="large-copy">
+            Universal Academy Algebra 1 stores lesson progress and
+            scratch-paper work on the device. It does not require an account,
+            does not show ads, and does not send practice data to Altaris
+            Labs. The privacy policy for that app is at
+            altarislabs.dev/universal-academy/algebra-1/privacy.
+          </p>
+          <p className="large-copy">
             The Marketplace on this website, when you use it, stores listings
             you upload, items you buy, and the display name on those listings.
             Card payments and seller payouts for that website shop are handled
